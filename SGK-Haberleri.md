@@ -1,0 +1,1 @@
+SGK Bülteni: [SGK Haberleri](https://www.sgkbulteni.com/sgk-haberleri/) sitesidir. Ekonomi,[emeklilik](https://www.sgkbulteni.com/emeklilik/) ve gündem haberleri içerir. SGK bülteni aracılığıyla yaşanan son gelişmeleri takip edebilirsiniz. 
